@@ -25,6 +25,12 @@
 
 </div>
 
+<div align="center">
+
+[**About**](#about) · [**Skills**](#tech-stack) · [**Projects**](#featured-projects) · [**Experience**](#experience) · [**Education**](#education) · [**Certifications**](#certifications) · [**Connect**](#connect)
+
+</div>
+
 ---
 
 ## About
@@ -202,6 +208,20 @@ Analyzed application hosting requirements and evaluated cloud architecture scena
 
 ---
 
+## Education
+
+<div align="center">
+
+| Institute | Program | Period | Score |
+|:--|:--|:--:|:--:|
+| **R. C. Patel Institute of Technology**, Shirpur | B.Tech in Computer Engineering | Sep 2023 – May 2027 | CGPA 8.49 / 10 |
+| **ASC Junior College**, Chopda | HSC | 2021 – 2023 | 77.17% |
+| **Pratap Vidya Mandir**, Chopda | SSC | 2021 | 99.40% |
+
+</div>
+
+---
+
 ## Achievements
 
 <div align="center">
@@ -269,37 +289,13 @@ Analyzed application hosting requirements and evaluated cloud architecture scena
 
 ---
 
-## GitHub Analytics
+## GitHub Snapshot
 
 <div align="center">
-
-<img src="https://streak-stats.demolab.com?user=IshitaGujarathi&theme=dark&hide_border=true&background=0B0820&ring=8B5CF6&fire=A78BFA&currStreakLabel=C4B5FD&sideLabels=DDD6FE&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=A78BFA" alt="GitHub Streak" />
-
-<br/>
 
 ![Top Language](https://img.shields.io/github/languages/top/IshitaGujarathi/DataCo-Supply-Chain-Analytics?style=for-the-badge&color=6d28d9&label=DATACO+TOP+LANGUAGE)
 ![Repo Size](https://img.shields.io/github/repo-size/IshitaGujarathi/DataCo-Supply-Chain-Analytics?style=for-the-badge&color=4f46e5&label=DATACO+REPO+SIZE)
 ![Last Commit](https://img.shields.io/github/last-commit/IshitaGujarathi/DataCo-Supply-Chain-Analytics?style=for-the-badge&color=4c1d95&label=LAST+COMMIT)
-
-</div>
-
----
-
-## Contribution Activity
-
-<div align="center">
-
-<img src="https://ghchart.rshah.org/7c3aed/IshitaGujarathi" alt="Contribution chart" width="100%" />
-
-</div>
-
----
-
-## Contribution Snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/IshitaGujarathi/IshitaGujarathi/output/github-snake-dark.svg" alt="Contribution Snake" width="100%" />
 
 </div>
 
