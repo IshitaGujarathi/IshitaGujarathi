@@ -1,16 +1,15 @@
 <div align="center">
 
-<img src="assets/header.svg" alt="Ishita Gujarathi - Data Analyst" width="100%" />
-
-<br/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:6d28d9&height=230&section=header&text=Ishita%20Gujarathi&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=Data%20Analyst%20%7C%20BI%20%26%20Analytics%20%7C%20SQL%20%7C%20Python%20%7C%20Power%20BI&descSize=18&descAlignY=60&animation=fadeIn" width="100%" alt="header" />
 
 <a href="https://github.com/IshitaGujarathi">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=760&lines=Turning+raw+data+into+business+decisions;SQL+%7C+Python+%7C+Power+BI+%7C+Tableau;Dashboards+%C2%B7+EDA+%C2%B7+Data+Storytelling" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=780&lines=Turning+raw+data+into+business+decisions;SQL+%7C+Python+%7C+Power+BI+%7C+Tableau;Dashboards+%C2%B7+EDA+%C2%B7+Data+Storytelling;Computer+Engineering+Student+%C2%B7+Class+of+2027" alt="Typing SVG" />
 </a>
 
 <br/><br/>
 
-![B.Tech](https://img.shields.io/badge/B.Tech-Computer_Engineering-4c1d95?style=for-the-badge)
+![B.Tech](https://img.shields.io/badge/B.Tech-Computer_Engineering-4c1d95?style=for-the-badge&logo=academia&logoColor=white)
+![CGPA](https://img.shields.io/badge/CGPA-8.49%2F10-6d28d9?style=for-the-badge)
 ![Batch](https://img.shields.io/badge/Batch-2027-4f46e5?style=for-the-badge)
 ![Location](https://img.shields.io/badge/Maharashtra-India-7c3aed?style=for-the-badge&logo=googlemaps&logoColor=white)
 
@@ -22,10 +21,6 @@
 ![Profile Views](https://komarev.com/ghpvc/?username=IshitaGujarathi&style=flat-square&color=7c3aed&label=PROFILE+VIEWS)
 ![Followers](https://img.shields.io/github/followers/IshitaGujarathi?style=flat-square&color=6d28d9&label=FOLLOWERS)
 ![Stars](https://img.shields.io/github/stars/IshitaGujarathi/DataCo-Supply-Chain-Analytics?style=flat-square&color=4f46e5&label=DATACO+STARS)
-
-</div>
-
-<div align="center">
 
 [**About**](#about) · [**Skills**](#tech-stack) · [**Projects**](#featured-projects) · [**Experience**](#experience) · [**Education**](#education) · [**Certifications**](#certifications) · [**Connect**](#connect)
 
@@ -41,7 +36,9 @@ My engineering background (Java, Spring Boot, React.js, MySQL) means I understan
 
 <div align="center">
 
-<img src="assets/pipeline.svg" alt="Analytics workflow" width="100%" />
+| 01 · Raw Data | 02 · Clean | 03 · Query | 04 · Visualize | 05 · Decide |
+|:--:|:--:|:--:|:--:|:--:|
+| CSV · MySQL | pandas · NumPy | SQL · EDA | Power BI · Tableau | KPIs · Insights |
 
 </div>
 
@@ -49,6 +46,7 @@ My engineering background (Java, Spring Boot, React.js, MySQL) means I understan
 - Analytical SQL on **MySQL**: ranking, aggregation, and trend queries
 - Executive-style dashboards covering KPIs, operations, and risk
 - Exposure to machine learning, AWS cloud architecture, and generative AI tools
+- Full stack foundation: Java, Spring Boot, React.js, REST APIs, WebSocket
 
 > **Open To:** `Data Analyst` · `Junior Data Analyst` · `BI Analyst` · `Data Analytics Intern`
 
@@ -73,11 +71,13 @@ My engineering background (Java, Spring Boot, React.js, MySQL) means I understan
 ![Pandas](https://img.shields.io/badge/Pandas-5b21b6?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-4338ca?style=for-the-badge&logo=numpy&logoColor=white)
 
-**Databases**
+**Frontend, Backend & Databases**
 
-![MySQL](https://img.shields.io/badge/MySQL-4c1d95?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4f46e5?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-6d28d9?style=for-the-badge&logo=mongodb&logoColor=white)
+![React](https://img.shields.io/badge/React.js-4c1d95?style=for-the-badge&logo=react&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-4f46e5?style=for-the-badge&logo=springboot&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-6d28d9?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-5b21b6?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-4338ca?style=for-the-badge&logo=mongodb&logoColor=white)
 
 **Cloud, DevOps & Tooling**
 
@@ -86,6 +86,8 @@ My engineering background (Java, Spring Boot, React.js, MySQL) means I understan
 ![GitHub](https://img.shields.io/badge/GitHub-6d28d9?style=for-the-badge&logo=github&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-5b21b6?style=for-the-badge&logo=jupyter&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-4338ca?style=for-the-badge&logo=docker&logoColor=white)
+
+<br/>
 
 <img src="https://skillicons.dev/icons?i=python,mysql,postgres,mongodb,java,spring,react,js,git,github,aws,docker,vscode&theme=dark&perline=13" alt="Skill Icons" />
 
@@ -181,6 +183,22 @@ A real-time messaging application built for low-latency communication.
 
 </details>
 
+<details>
+<summary><b>E-Commerce Website</b></summary>
+
+<br/>
+
+A responsive storefront for product browsing and user interactions.
+
+| | |
+|:--|:--|
+| **Stack** | Java, Spring Boot, React.js, MySQL, REST APIs |
+| **Features** | Product browsing and details, shopping cart |
+| **Deployment** | Vercel via Git/GitHub |
+| **Repository** | [GitHub Profile](https://github.com/IshitaGujarathi) |
+
+</details>
+
 ---
 
 ## Experience
@@ -226,7 +244,9 @@ Analyzed application hosting requirements and evaluated cloud architecture scena
 
 <div align="center">
 
-<img src="assets/highlights.svg" alt="Highlights" width="100%" />
+| 🏆 3 Rounds | 💻 250+ | 🔥 100 Days | 🎓 8.49 |
+|:--:|:--:|:--:|:--:|
+| Smart India Hackathon | Problems Solved | LeetCode Streak | B.Tech CGPA |
 
 <br/>
 
@@ -289,13 +309,26 @@ Analyzed application hosting requirements and evaluated cloud architecture scena
 
 ---
 
-## GitHub Snapshot
+## GitHub Analytics
 
 <div align="center">
 
-![Top Language](https://img.shields.io/github/languages/top/IshitaGujarathi/DataCo-Supply-Chain-Analytics?style=for-the-badge&color=6d28d9&label=DATACO+TOP+LANGUAGE)
-![Repo Size](https://img.shields.io/github/repo-size/IshitaGujarathi/DataCo-Supply-Chain-Analytics?style=for-the-badge&color=4f46e5&label=DATACO+REPO+SIZE)
-![Last Commit](https://img.shields.io/github/last-commit/IshitaGujarathi/DataCo-Supply-Chain-Analytics?style=for-the-badge&color=4c1d95&label=LAST+COMMIT)
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=IshitaGujarathi&show_icons=true&theme=radical&hide_border=true&bg_color=0f0c29&title_color=a78bfa&icon_color=7c3aed&text_color=e0e7ff&count_private=true" alt="GitHub Stats" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=IshitaGujarathi&layout=compact&theme=radical&hide_border=true&bg_color=0f0c29&title_color=a78bfa&text_color=e0e7ff" alt="Top Languages" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=IshitaGujarathi&theme=dark&hide_border=true&background=0B0820&ring=8B5CF6&fire=A78BFA&currStreakLabel=C4B5FD&sideLabels=DDD6FE&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=A78BFA" alt="GitHub Streak" />
+
+</div>
+
+---
+
+## GitHub Trophies
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=IshitaGujarathi&theme=onedark&no-frame=true&no-bg=true&column=7&margin-w=10&margin-h=10" alt="GitHub Trophies" />
 
 </div>
 
@@ -339,6 +372,6 @@ Open To:
 
 *Data is only valuable when it changes a decision.*
 
-<img src="assets/footer.svg" alt="" width="100%" height="110" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6d28d9,50:302b63,100:0f0c29&height=150&section=footer" width="100%" alt="footer" />
 
 </div>
