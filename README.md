@@ -1,45 +1,31 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:6d28d9&height=230&section=header&text=Ishita%20Gujarathi&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=Data%20Analyst%20%7C%20BI%20%26%20Analytics%20%7C%20SQL%20%7C%20Python%20%7C%20Power%20BI&descSize=18&descAlignY=60&animation=fadeIn" width="100%" alt="header" />
+<img src="assets/header.svg" alt="Ishita Gujarathi - Data Analyst" width="100%" />
 
-<a href="https://github.com/IshitaGujarathi">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=780&lines=Turning+raw+data+into+business+decisions;SQL+%7C+Python+%7C+Power+BI+%7C+Tableau;Dashboards+%C2%B7+EDA+%C2%B7+Data+Storytelling;Computer+Engineering+Student+%C2%B7+Class+of+2027" alt="Typing SVG" />
-</a>
+<img src="assets/typing.svg" alt="Turning raw data into business decisions" width="100%" />
+
+<br/>
+
+<a href="https://github.com/IshitaGujarathi?tab=repositories"><img src="assets/btn-portfolio.svg" alt="Portfolio" height="46" /></a>
+<a href="https://linkedin.com/in/ishita-gujarathi-370186302"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="46" /></a>
+<a href="mailto:ishgujarathi07@gmail.com"><img src="assets/btn-email.svg" alt="Email" height="46" /></a>
+<a href="https://github.com/IshitaGujarathi"><img src="assets/btn-github.svg" alt="GitHub" height="46" /></a>
 
 <br/><br/>
-
-![B.Tech](https://img.shields.io/badge/B.Tech-Computer_Engineering-4c1d95?style=for-the-badge&logo=academia&logoColor=white)
-![CGPA](https://img.shields.io/badge/CGPA-8.49%2F10-6d28d9?style=for-the-badge)
-![Batch](https://img.shields.io/badge/Batch-2027-4f46e5?style=for-the-badge)
-![Location](https://img.shields.io/badge/Maharashtra-India-7c3aed?style=for-the-badge&logo=googlemaps&logoColor=white)
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-Projects-4c1d95?style=for-the-badge&logo=github&logoColor=white)](https://github.com/IshitaGujarathi?tab=repositories)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-4f46e5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ishita-gujarathi-370186302)
-[![Email](https://img.shields.io/badge/Email-Contact-6d28d9?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ishgujarathi07@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-312e81?style=for-the-badge&logo=github&logoColor=white)](https://github.com/IshitaGujarathi)
-
-![Profile Views](https://komarev.com/ghpvc/?username=IshitaGujarathi&style=flat-square&color=7c3aed&label=PROFILE+VIEWS)
-![Followers](https://img.shields.io/github/followers/IshitaGujarathi?style=flat-square&color=6d28d9&label=FOLLOWERS)
-![Stars](https://img.shields.io/github/stars/IshitaGujarathi/DataCo-Supply-Chain-Analytics?style=flat-square&color=4f46e5&label=DATACO+STARS)
 
 [**About**](#about) · [**Skills**](#tech-stack) · [**Projects**](#featured-projects) · [**Experience**](#experience) · [**Education**](#education) · [**Certifications**](#certifications) · [**Connect**](#connect)
 
 </div>
 
----
-
-## About
+<a id="about"></a>
+<img src="assets/sec-about.svg" alt="About" width="100%" />
 
 Computer Engineering student specializing in **Data Analytics and Business Intelligence**. I clean, model, and analyze data with **Python, SQL, and Excel**, then turn it into clear **Power BI and Tableau dashboards** that support real business decisions.
 
 My engineering background (Java, Spring Boot, React.js, MySQL) means I understand how data is produced, stored, and served, not just how it is visualized. I start from the business question, validate the data, and deliver insight someone can act on.
 
 <div align="center">
-
-| 01 · Raw Data | 02 · Clean | 03 · Query | 04 · Visualize | 05 · Decide |
-|:--:|:--:|:--:|:--:|:--:|
-| CSV · MySQL | pandas · NumPy | SQL · EDA | Power BI · Tableau | KPIs · Insights |
-
+<img src="assets/pipeline.svg" alt="Analytics workflow: Raw Data, Clean, Query, Visualize, Decide" width="100%" />
 </div>
 
 - Exploratory and statistical analysis with **pandas** and **NumPy**
@@ -50,54 +36,15 @@ My engineering background (Java, Spring Boot, React.js, MySQL) means I understan
 
 > **Open To:** `Data Analyst` · `Junior Data Analyst` · `BI Analyst` · `Data Analytics Intern`
 
----
-
-## Tech Stack
+<a id="tech-stack"></a>
+<img src="assets/sec-tech-stack.svg" alt="Tech Stack" width="100%" />
 
 <div align="center">
-
-**Languages**
-
-![Python](https://img.shields.io/badge/Python-4c1d95?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4f46e5?style=for-the-badge&logo=postgresql&logoColor=white)
-![Java](https://img.shields.io/badge/Java-6d28d9?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-5b21b6?style=for-the-badge&logo=javascript&logoColor=white)
-
-**Analytics & Visualization**
-
-![Power BI](https://img.shields.io/badge/Power_BI-4c1d95?style=for-the-badge&logo=powerbi&logoColor=white)
-![Tableau](https://img.shields.io/badge/Tableau-4f46e5?style=for-the-badge&logo=tableau&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-6d28d9?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-5b21b6?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-4338ca?style=for-the-badge&logo=numpy&logoColor=white)
-
-**Frontend, Backend & Databases**
-
-![React](https://img.shields.io/badge/React.js-4c1d95?style=for-the-badge&logo=react&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-4f46e5?style=for-the-badge&logo=springboot&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-6d28d9?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-5b21b6?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4338ca?style=for-the-badge&logo=mongodb&logoColor=white)
-
-**Cloud, DevOps & Tooling**
-
-![AWS](https://img.shields.io/badge/AWS-4c1d95?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-![Git](https://img.shields.io/badge/Git-4f46e5?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-6d28d9?style=for-the-badge&logo=github&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-5b21b6?style=for-the-badge&logo=jupyter&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-4338ca?style=for-the-badge&logo=docker&logoColor=white)
-
-<br/>
-
-<img src="https://skillicons.dev/icons?i=python,mysql,postgres,mongodb,java,spring,react,js,git,github,aws,docker,vscode&theme=dark&perline=13" alt="Skill Icons" />
-
+<img src="assets/stack.svg" alt="Tech stack" width="100%" />
 </div>
 
----
-
-## Analytics & AI Expertise
-
-<div align="center">
+<a id="analytics-ai-expertise"></a>
+<img src="assets/sec-analytics-ai-expertise.svg" alt="Analytics and AI Expertise" width="100%" />
 
 | Domain | Proficiency | Details |
 |:--|:--:|:--|
@@ -109,11 +56,8 @@ My engineering background (Java, Spring Boot, React.js, MySQL) means I understan
 | **Machine Learning** | `Foundational` | Guided data science and ML tasks from the AI/ML with Data Science internship |
 | **Cloud & Generative AI Tools** | `Foundational` | AWS fundamentals, prompt engineering, Claude, ChatGPT, GitHub Copilot |
 
-</div>
-
----
-
-## Featured Projects
+<a id="featured-projects"></a>
+<img src="assets/sec-featured-projects.svg" alt="Featured Projects" width="100%" />
 
 <details open>
 <summary><b>DataCo Supply Chain Analytics</b></summary>
@@ -199,9 +143,8 @@ A responsive storefront for product browsing and user interactions.
 
 </details>
 
----
-
-## Experience
+<a id="experience"></a>
+<img src="assets/sec-experience.svg" alt="Experience" width="100%" />
 
 ### AI/ML with Data Science Intern · YBI Foundation
 `Dec 2024 – Jan 2025`
@@ -224,11 +167,8 @@ Analyzed application hosting requirements and evaluated cloud architecture scena
 
 `AWS` `Cloud Architecture` `Solution Design`
 
----
-
-## Education
-
-<div align="center">
+<a id="education"></a>
+<img src="assets/sec-education.svg" alt="Education" width="100%" />
 
 | Institute | Program | Period | Score |
 |:--|:--|:--:|:--:|
@@ -236,19 +176,12 @@ Analyzed application hosting requirements and evaluated cloud architecture scena
 | **ASC Junior College**, Chopda | HSC | 2021 – 2023 | 77.17% |
 | **Pratap Vidya Mandir**, Chopda | SSC | 2021 | 99.40% |
 
-</div>
-
----
-
-## Achievements
+<a id="achievements"></a>
+<img src="assets/sec-achievements.svg" alt="Achievements" width="100%" />
 
 <div align="center">
-
-| 🏆 3 Rounds | 💻 250+ | 🔥 100 Days | 🎓 8.49 |
-|:--:|:--:|:--:|:--:|
-| Smart India Hackathon | Problems Solved | LeetCode Streak | B.Tech CGPA |
-
-<br/>
+<img src="assets/highlights.svg" alt="Highlights" width="100%" />
+</div>
 
 | Recognition | Details |
 |:--|:--|
@@ -259,82 +192,26 @@ Analyzed application hosting requirements and evaluated cloud architecture scena
 | **Project Management** | Agile & Scrum Fundamentals course, ACM Student Chapter, RCPIT (Aug 2026) |
 | **AI Fluency** | Claude Fluency certification |
 
+<a id="certifications"></a>
+<img src="assets/sec-certifications.svg" alt="Certifications" width="100%" />
+
+<div align="center">
+<img src="assets/certs.svg" alt="Certifications" width="100%" />
 </div>
 
----
-
-## Certifications
+<a id="coding-profiles"></a>
+<img src="assets/sec-coding-profiles.svg" alt="Coding Profiles" width="100%" />
 
 <div align="center">
 
-**IBM**
-
-![IBM](https://img.shields.io/badge/Data_Analytics_with_Python-IBM_Cognitive_Class-4c1d95?style=flat-square&logo=ibm&logoColor=white)
-![IBM](https://img.shields.io/badge/SQL_and_Relational_Databases_101-IBM_Skills_Network-4f46e5?style=flat-square&logo=ibm&logoColor=white)
-
-**Microsoft**
-
-![Microsoft](https://img.shields.io/badge/Power_BI_Learning_Badges-Microsoft_Learn-6d28d9?style=flat-square&logo=microsoft&logoColor=white)
-
-**Infosys Springboard**
-
-![Infosys](https://img.shields.io/badge/Database_SQL-Infosys_Springboard-5b21b6?style=flat-square)
-
-**HackerRank & CodeChef**
-
-![HackerRank](https://img.shields.io/badge/SQL_Basic-HackerRank-4338ca?style=flat-square&logo=hackerrank&logoColor=white)
-![CodeChef](https://img.shields.io/badge/SQL_Practice_Queries-CodeChef-4c1d95?style=flat-square&logo=codechef&logoColor=white)
-
-**AWS**
-
-![AWS](https://img.shields.io/badge/AWS_Cloud_Essentials-AWS-4f46e5?style=flat-square&logo=amazonwebservices&logoColor=white)
-
-**Anthropic**
-
-![Claude](https://img.shields.io/badge/Claude_Fluency-Anthropic-6d28d9?style=flat-square)
+<a href="https://leetcode.com"><img src="assets/btn-leetcode.svg" alt="LeetCode" height="46" /></a>
+<a href="https://www.hackerrank.com"><img src="assets/btn-hackerrank.svg" alt="HackerRank" height="46" /></a>
+<a href="https://www.codechef.com"><img src="assets/btn-codechef.svg" alt="CodeChef" height="46" /></a>
 
 </div>
 
----
-
-## Coding Profiles
-
-<div align="center">
-
-[![LeetCode](https://img.shields.io/badge/LeetCode-100_Day_Streak-4c1d95?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com)
-[![HackerRank](https://img.shields.io/badge/HackerRank-SQL_Basic-4f46e5?style=for-the-badge&logo=hackerrank&logoColor=white)](https://www.hackerrank.com)
-[![CodeChef](https://img.shields.io/badge/CodeChef-SQL_Practice-6d28d9?style=for-the-badge&logo=codechef&logoColor=white)](https://www.codechef.com)
-
-</div>
-
----
-
-## GitHub Analytics
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=IshitaGujarathi&show_icons=true&theme=radical&hide_border=true&bg_color=0f0c29&title_color=a78bfa&icon_color=7c3aed&text_color=e0e7ff&count_private=true" alt="GitHub Stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=IshitaGujarathi&layout=compact&theme=radical&hide_border=true&bg_color=0f0c29&title_color=a78bfa&text_color=e0e7ff" alt="Top Languages" />
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=IshitaGujarathi&theme=dark&hide_border=true&background=0B0820&ring=8B5CF6&fire=A78BFA&currStreakLabel=C4B5FD&sideLabels=DDD6FE&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=A78BFA" alt="GitHub Streak" />
-
-</div>
-
----
-
-## GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=IshitaGujarathi&theme=onedark&no-frame=true&no-bg=true&column=7&margin-w=10&margin-h=10" alt="GitHub Trophies" />
-
-</div>
-
----
-
-## Current Focus
+<a id="current-focus"></a>
+<img src="assets/sec-current-focus.svg" alt="Current Focus" width="100%" />
 
 ```yaml
 Learning:
@@ -357,21 +234,20 @@ Open To:
   - Data Analytics internships
 ```
 
----
-
-## Connect
+<a id="connect"></a>
+<img src="assets/sec-connect.svg" alt="Connect" width="100%" />
 
 <div align="center">
 
-[![Gmail](https://img.shields.io/badge/Gmail-ishgujarathi07@gmail.com-4c1d95?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ishgujarathi07@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-ishita--gujarathi-4f46e5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ishita-gujarathi-370186302)
-[![GitHub](https://img.shields.io/badge/GitHub-IshitaGujarathi-6d28d9?style=for-the-badge&logo=github&logoColor=white)](https://github.com/IshitaGujarathi)
-[![Portfolio](https://img.shields.io/badge/Portfolio-View_Projects-312e81?style=for-the-badge&logo=githubpages&logoColor=white)](https://github.com/IshitaGujarathi?tab=repositories)
+<a href="mailto:ishgujarathi07@gmail.com"><img src="assets/btn-gmail.svg" alt="Gmail" height="46" /></a>
+<a href="https://linkedin.com/in/ishita-gujarathi-370186302"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="46" /></a>
+<a href="https://github.com/IshitaGujarathi"><img src="assets/btn-github.svg" alt="GitHub" height="46" /></a>
+<a href="https://github.com/IshitaGujarathi?tab=repositories"><img src="assets/btn-portfolio.svg" alt="Portfolio" height="46" /></a>
 
-<br/>
+<br/><br/>
 
 *Data is only valuable when it changes a decision.*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6d28d9,50:302b63,100:0f0c29&height=150&section=footer" width="100%" alt="footer" />
+<img src="assets/footer.svg" alt="" width="100%" height="110" />
 
 </div>
