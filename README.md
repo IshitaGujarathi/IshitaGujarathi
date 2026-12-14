@@ -1,312 +1,361 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F0C29,50:302B63,100:6D28D9&height=260&section=header&text=Ishita%20Gujarathi&fontSize=52&fontColor=E9D5FF&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20Java%20Full%20Stack%20Developer%20%7C%20AI%2FML%20Enthusiast&descAlignY=58&descSize=18&descColor=C4B5FD" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:6d28d9&height=220&section=header&text=Ishita%20Gujarathi&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=Data%20Analyst%20%7C%20BI%20%26%20Analytics&descSize=20&descAlignY=58&animation=fadeIn" width="100%" />
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&width=650&lines=Java+%7C+Spring+Boot+%7C+React.js+%7C+MySQL;JWT+Auth+%7C+REST+APIs+%7C+PostgreSQL+%7C+Supabase;Exploring+AI%2FNLP+%7C+250%2B+DSA+Problems+Solved;Final+Year+B.Tech+Computer+Engineering+%E2%80%A2+2027" alt="Typing SVG" />
+<a href="https://github.com/IshitaGujarathi">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=700&lines=Turning+raw+data+into+business+decisions;SQL+%7C+Python+%7C+Power+BI+%7C+Tableau;Dashboards+%C2%B7+EDA+%C2%B7+Data+Storytelling;Computer+Engineering+Student+%C2%B7+Class+of+2027" alt="Typing SVG" />
 </a>
 
 <br/>
 
-![B.Tech Computer Engineering](https://img.shields.io/badge/B.Tech-Computer%20Engineering-6D28D9?style=flat-square&labelColor=0F0C29)
-![CGPA](https://img.shields.io/badge/CGPA-8.49%2F10-8B5CF6?style=flat-square&labelColor=0F0C29)
-![Final Year](https://img.shields.io/badge/Final%20Year-Batch%202027-A78BFA?style=flat-square&labelColor=0F0C29)
-![Location](https://img.shields.io/badge/📍-India-7C3AED?style=flat-square&labelColor=0F0C29)
+![B.Tech](https://img.shields.io/badge/B.Tech-Computer_Engineering-4c1d95?style=for-the-badge&logo=academia&logoColor=white)
+![CGPA](https://img.shields.io/badge/CGPA-8.49%2F10-6d28d9?style=for-the-badge)
+![Batch](https://img.shields.io/badge/Batch-2027-4f46e5?style=for-the-badge)
+![Location](https://img.shields.io/badge/Maharashtra-India-7c3aed?style=for-the-badge&logo=googlemaps&logoColor=white)
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-5B21B6?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ishita-gujarathi-370186302/)
-[![Email](https://img.shields.io/badge/Email-4C1D95?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ishgujarathi07@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-2E1065?style=for-the-badge&logo=github&logoColor=white)](https://github.com/IshitaGujarathi)
+[![Portfolio](https://img.shields.io/badge/Portfolio-GitHub-4c1d95?style=for-the-badge&logo=github&logoColor=white)](https://github.com/IshitaGujarathi?tab=repositories)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-4f46e5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ishita-gujarathi-370186302)
+[![Email](https://img.shields.io/badge/Email-Contact-6d28d9?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ishgujarathi07@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-312e81?style=for-the-badge&logo=github&logoColor=white)](https://github.com/IshitaGujarathi)
 
 <br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=IshitaGujarathi&color=6D28D9&style=flat-square&label=Profile+Views)
-![Followers](https://img.shields.io/github/followers/IshitaGujarathi?color=8B5CF6&style=flat-square&label=Followers&labelColor=0F0C29)
-![Stars](https://img.shields.io/github/stars/IshitaGujarathi?color=A78BFA&style=flat-square&label=Stars&labelColor=0F0C29)
+![Profile Views](https://komarev.com/ghpvc/?username=IshitaGujarathi&style=flat-square&color=7c3aed&label=PROFILE+VIEWS)
+![Followers](https://img.shields.io/github/followers/IshitaGujarathi?style=flat-square&color=6d28d9&label=FOLLOWERS)
+![Stars](https://img.shields.io/github/stars/IshitaGujarathi?style=flat-square&color=4f46e5&label=STARS)
 
 </div>
 
-<br/>
+---
+
+## About
+
+Computer Engineering student specializing in **Data Analytics and Business Intelligence**. I clean, model, and analyze data with **Python, SQL, and Excel**, then turn it into clear **Power BI and Tableau dashboards** that support real business decisions.
+
+My engineering background (Java, Spring Boot, React.js, MySQL) means I understand how data is produced, stored, and served, not just how it is visualized. I approach analytics with a product mindset: start from the business question, validate the data, and deliver insight that someone can act on.
+
+- Exploratory and statistical analysis with **pandas** and **NumPy**
+- Analytical SQL on **MySQL**: ranking, aggregation, and trend queries
+- Executive-style dashboards covering KPIs, operations, and risk
+- Exposure to machine learning, AWS cloud architecture, and generative AI tools
+
+**Open To:** `Data Analyst` · `Junior Data Analyst` · `BI Analyst` · `Data Analytics Intern`
 
 ---
 
-## 🟣 About Me
-
-<img align="right" width="260" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Java-Dark.svg" alt="Java"/>
-
-I'm **Ishita Gujarathi**, a final-year **B.Tech Computer Engineering** student and **Java Full Stack Developer** with hands-on experience building secure, end-to-end web applications. My core strength is **backend engineering with Java and Spring Boot** — designing layered, MVC-based architectures backed by **Spring Data JPA**, and securing them with **Spring Security and JWT-based authentication with role-based access control**. On the frontend, I build responsive, component-driven interfaces with **React.js**.
-
-I care about **clean architecture, relational database design, and reliable RESTful APIs** as much as I care about shipping features — with production experience across **MySQL, PostgreSQL, and Supabase**. My problem-solving foundation runs deep: **250+ Data Structures & Algorithms problems solved** across LeetCode, HackerRank, and CodeChef, spanning arrays, trees, graphs, and dynamic programming.
-
-I'm also expanding into **AI/ML and NLP**, applying working knowledge of **Python** and foundational machine learning concepts to real projects — including an AI-powered resume analysis tool currently in development, and reinforced through a hands-on **AI/ML with Data Science internship**. I approach engineering with a **product mindset**: build it secure, build it scalable, build it to last.
-
-**🎯 Open To:**
-- Software Engineer Roles
-- Java Full Stack Developer Roles
-- Backend Developer Roles
-- AI/ML-Oriented Opportunities
-- Open Source Collaboration
-
----
-
-## 🟣 Tech Stack
+## Tech Stack
 
 <div align="center">
 
 **Languages**
 
-![Java](https://skillicons.dev/icons?i=java) ![Python](https://skillicons.dev/icons?i=python) ![JavaScript](https://skillicons.dev/icons?i=javascript) ![SQL](https://skillicons.dev/icons?i=mysql) ![HTML5](https://skillicons.dev/icons?i=html) ![CSS3](https://skillicons.dev/icons?i=css)
+![Python](https://img.shields.io/badge/Python-4c1d95?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4f46e5?style=for-the-badge&logo=postgresql&logoColor=white)
+![Java](https://img.shields.io/badge/Java-6d28d9?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-5b21b6?style=for-the-badge&logo=javascript&logoColor=white)
 
-**Frontend**
+**Analytics & Visualization**
 
-![React](https://skillicons.dev/icons?i=react) ![Bootstrap](https://skillicons.dev/icons?i=bootstrap) ![HTML5](https://skillicons.dev/icons?i=html) ![CSS3](https://skillicons.dev/icons?i=css)
+![Power BI](https://img.shields.io/badge/Power_BI-4c1d95?style=for-the-badge&logo=powerbi&logoColor=white)
+![Tableau](https://img.shields.io/badge/Tableau-4f46e5?style=for-the-badge&logo=tableau&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-6d28d9?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-5b21b6?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-4338ca?style=for-the-badge&logo=numpy&logoColor=white)
 
-**Backend & Databases**
+**Databases**
 
-![Spring](https://skillicons.dev/icons?i=spring) ![MySQL](https://skillicons.dev/icons?i=mysql) ![PostgreSQL](https://skillicons.dev/icons?i=postgres) ![Supabase](https://skillicons.dev/icons?i=supabase)
+![MySQL](https://img.shields.io/badge/MySQL-4c1d95?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4f46e5?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-6d28d9?style=for-the-badge&logo=mongodb&logoColor=white)
 
 **Cloud, DevOps & Tooling**
 
-![AWS](https://skillicons.dev/icons?i=aws) ![Git](https://skillicons.dev/icons?i=git) ![GitHub](https://skillicons.dev/icons?i=github) ![Postman](https://skillicons.dev/icons?i=postman) ![Maven](https://skillicons.dev/icons?i=maven) ![VSCode](https://skillicons.dev/icons?i=vscode) ![Eclipse](https://skillicons.dev/icons?i=eclipse)
+![AWS](https://img.shields.io/badge/AWS-4c1d95?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![Git](https://img.shields.io/badge/Git-4f46e5?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-6d28d9?style=for-the-badge&logo=github&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-5b21b6?style=for-the-badge&logo=jupyter&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-4338ca?style=for-the-badge&logo=docker&logoColor=white)
+
+<br/>
+
+<img src="https://skillicons.dev/icons?i=python,mysql,postgres,mongodb,java,spring,react,js,git,github,aws,docker,vscode&theme=dark&perline=13" alt="Skill Icons" />
 
 </div>
 
 ---
 
-## 🟣 AI / ML Expertise
+## Analytics & AI Expertise
 
 <div align="center">
 
 | Domain | Proficiency | Details |
-|---|:---:|---|
-| **Machine Learning Fundamentals** | 🟣🟣⚪⚪⚪ | Foundational knowledge reinforced through an AI/ML with Data Science internship |
-| **AI / NLP Techniques** | 🟣🟣⚪⚪⚪ | Applying NLP techniques to analyze and score resume content |
-| **Prompt Engineering** | 🟣🟣🟣⚪⚪ | AWS-certified — Foundations of Prompt Engineering |
-| **Generative AI Concepts** | 🟣🟣🟣⚪⚪ | AWS-certified — Introduction to Generative AI: Art of the Possible |
-| **AI-Powered Application Development** | 🟣🟣🟣⚪⚪ | Building an AI-driven resume analysis platform end-to-end |
+|:--|:--:|:--|
+| **Data Cleaning & ETL-style Preparation** | `Applied` | Handling missing values, type fixes, deduplication, and feature preparation with pandas and NumPy |
+| **Exploratory & Statistical Analysis** | `Applied` | Distribution analysis, segmentation, correlation, and performance breakdowns |
+| **SQL Analytics** | `Applied` | Aggregations, joins, ranking, and monthly trend queries on MySQL |
+| **BI & Dashboard Design** | `Applied` | Power BI and Tableau dashboards with KPI cards, drill-downs, and data storytelling |
+| **Excel Reporting** | `Applied` | Summaries, charts, and interactive dashboards for reporting |
+| **Machine Learning** | `Foundational` | Guided data science and ML tasks from the AI/ML with Data Science internship |
+| **Cloud & Generative AI Tools** | `Foundational` | AWS fundamentals, prompt engineering, Claude, ChatGPT, GitHub Copilot |
 
 </div>
 
 ---
 
-## 🟣 Featured Projects
+## Featured Projects
 
 <details open>
-<summary><b>🛍️ E-Commerce Platform</b></summary>
+<summary><b>DataCo Supply Chain Analytics</b></summary>
+
 <br/>
 
-A full-stack e-commerce application with a **React.js** frontend and **Spring Boot** backend, architected with MVC and layered design for maintainable, scalable code. Implements secure, role-specific access and complete product-to-checkout functionality.
+End-to-end analysis of the DataCo Smart Supply Chain dataset, covering sales, profitability, market performance, order status, and delivery operations, finished with an executive Power BI dashboard.
 
-| Attribute | Detail |
-|---|---|
-| **Stack** | React.js · Spring Boot · Spring Security · JWT · MySQL · Spring Data JPA · REST APIs · Maven |
-| **Scale** | Layered MVC architecture supporting product catalog, cart, and order management |
-| **Performance** | Optimized MySQL queries via Spring Data JPA for reliable, fast data persistence |
-| **Security** | JWT-based authentication with role-based access control (RBAC) via Spring Security |
-| **Impact** | Delivers a complete, secure shopping experience from browsing to checkout |
-| **Repository** | [GitHub →](https://github.com/IshitaGujarathi) |
+| | |
+|:--|:--|
+| **Stack** | Python (pandas, NumPy), SQL, MySQL, Power BI |
+| **Scale** | 180,519 order-line records across 65,752 distinct orders (Jan 2015 – Jan 2018) |
+| **Analysis** | Data cleaning, ETL-style preparation, exploratory and statistical analysis |
+| **SQL** | Market and category performance, customer rankings, monthly profit trends |
+| **Deliverable** | Three-page Power BI dashboard: executive KPIs, shipping performance, late-delivery risk |
+| **Repository** | [DataCo-Supply-Chain-Analytics](https://github.com/IshitaGujarathi/DataCo-Supply-Chain-Analytics) |
 
-**Engineering Notes:** Built RESTful APIs with full CRUD functionality for products, cart, and orders, backed by a relational MySQL schema designed through Spring Data JPA. The React.js frontend uses reusable components across browsing, cart, and checkout flows, while Spring Security and JWT enforce secure, role-specific access throughout the application.
+The project moves from raw order data to decision-ready insight. Python handles cleaning and exploration, MySQL answers targeted business questions, and Power BI presents the results as a story for executives, with a focus on where late deliveries and profit leakage occur.
 
 </details>
 
 <details>
-<summary><b>🎯 AI-Powered Placement Preparation Tracker</b></summary>
+<summary><b>Excel Data Analysis Dashboard</b></summary>
+
 <br/>
 
-A full-stack placement preparation dashboard helping students track **DSA progress, certifications, projects, aptitude preparation, and interview readiness** in one centralized, real-time interface.
+An interactive Excel dashboard that organizes, analyzes, and communicates key information for reporting.
 
-| Attribute | Detail |
-|---|---|
-| **Stack** | React.js · Spring Boot · Spring Data JPA · MySQL · REST APIs · Git |
-| **Scale** | Layered Controller–Service–Repository architecture for scalable data management |
-| **Performance** | MySQL schema supporting efficient CRUD operations across DSA topics, certifications & interview records |
-| **Security** | Structured, validated API access across all tracked modules |
-| **Impact** | Centralizes placement readiness into one real-time progress dashboard |
-| **Repository** | [GitHub →](https://github.com/IshitaGujarathi) |
+| | |
+|:--|:--|
+| **Stack** | Microsoft Excel |
+| **Analysis** | Data summaries and charts for reporting |
+| **Deliverable** | Interactive dashboard |
+| **Repository** | [GitHub Profile](https://github.com/IshitaGujarathi) |
 
-**Engineering Notes:** Backend services built with Java, Spring Boot, and Spring Data JPA expose RESTful APIs consumed by a responsive React.js frontend featuring real-time progress tracking. The layered architecture keeps the codebase clean, maintainable, and easy to extend as new tracking modules are added.
+A compact reporting project showing how summarized tables and charts can be turned into a dashboard that non-technical stakeholders can read at a glance.
 
 </details>
 
 <details>
-<summary><b>📄 Resume Analyzer</b> <i>(Under Development)</i></summary>
+<summary><b>Careerforge: AI-Powered Placement Preparation Tracker</b></summary>
+
 <br/>
 
-An AI-powered Resume Analyzer that evaluates resumes against job descriptions, surfacing skill-matching insights, missing keywords, and targeted optimization recommendations.
+A full-stack platform that tracks five areas of placement preparation: DSA, certifications, projects, goals, and interviews, with an integrated AI assistant.
 
-| Attribute | Detail |
-|---|---|
-| **Stack** | React.js · Spring Boot · REST APIs · PostgreSQL · Supabase · AI/NLP |
-| **Scale** | End-to-end pipeline covering resume parsing, analysis, and automated reporting |
-| **Performance** | Structured, real-time data storage via PostgreSQL and Supabase |
-| **Security** | Secure resume data handling across parsing and analysis stages |
-| **Impact** | Helps candidates optimize resumes for stronger job-description alignment |
-| **Repository** | [GitHub →](https://github.com/IshitaGujarathi) |
+| | |
+|:--|:--|
+| **Stack** | Java, Spring Boot, React.js, MySQL, Spring Data JPA, REST APIs |
+| **Architecture** | 3-layer Controller-Service-Repository design for modular CRUD operations |
+| **Feature** | AI-powered assistant integrated into the tracker |
+| **Deployment** | Vercel and Render |
+| **Repository** | [Placement-Preparation-Tracker--Careerforge](https://github.com/IshitaGujarathi/Placement-Preparation-Tracker--Careerforge) |
 
-**Engineering Notes:** Built with React.js and Spring Boot for resume parsing, analysis, and automated report generation, using PostgreSQL and Supabase for structured, real-time storage. Incorporates AI/NLP techniques to analyze resume content and generate targeted, actionable optimization recommendations.
+Built to track progress across multiple goal areas in one place, backed by a clean relational data model and REST APIs.
+
+</details>
+
+<details>
+<summary><b>Real-Time Chat Application</b></summary>
+
+<br/>
+
+A real-time messaging application built for low-latency communication.
+
+| | |
+|:--|:--|
+| **Stack** | Java, Spring Boot, React.js, WebSocket, STOMP, SockJS |
+| **Features** | Public chatroom, private messaging, live user presence, multimedia file sharing |
+| **Repository** | [GitHub Profile](https://github.com/IshitaGujarathi) |
 
 </details>
 
 ---
 
-## 🟣 Experience
+## Experience
 
-**AIML with Data Science Intern**
-**Ybi Foundation**
-`2 Weeks · Completed Jan 4, 2025`
+### AI/ML with Data Science Intern · YBI Foundation
+`Dec 2024 – Jan 2025`
 
-A focused internship applying foundational AI/ML and Data Science concepts to hands-on exercises, strengthening practical understanding of machine learning workflows.
+Applied Python, machine learning, and data analysis concepts to guided data science tasks and project work.
 
-- Applied core Machine Learning and Data Science concepts to guided project work
-- Practiced data analysis and model-building fundamentals in a structured internship format
-- Built a practical foundation later applied to AI/NLP-driven project work
+- Worked through data analysis and machine learning tasks in Python
+- Completed project work under a structured internship program
 
-`Machine Learning` `Data Science` `Python` `AI Fundamentals`
+`Python` `Machine Learning` `Data Analysis` `Data Science`
 
-<br/>
+### Data Analytics Job Simulation · Deloitte (Forage)
+`Mar 2026`
 
-**Solutions Architecture Job Simulation**
-**Amazon Web Services (via Forage)**
-`January 2026`
+Performed exploratory data analysis and designed dashboard wireframes to communicate business insights.
 
-A virtual job simulation replicating real-world AWS Solutions Architect responsibilities, focused on designing and reasoning about cloud infrastructure.
+- Explored a business dataset to surface findings
+- Designed Power BI and Tableau dashboard wireframes
+- Presented insights in a client-ready format
 
-- Worked through simulated cloud architecture design and infrastructure decision-making tasks
-- Applied AWS cloud fundamentals to practical, scenario-based problem solving
-- Strengthened understanding of scalable, cloud-native system design
+`EDA` `Power BI` `Tableau` `Dashboard Design` `Business Insights`
 
-`AWS` `Cloud Architecture` `Solutions Design`
+### Solutions Architecture Job Simulation · Amazon Web Services (Forage)
+`Jan 2026`
 
-<br/>
+Analyzed application hosting requirements and evaluated cloud architecture scenarios.
 
-**Data Analytics Job Simulation**
-**Deloitte (via Forage)**
-`March 2026`
+- Applied AWS fundamentals to scalable solution design
+- Evaluated architecture options against requirements
 
-A virtual job simulation modeled on Deloitte's data analytics workflows, focused on translating data into actionable business insights.
-
-- Analyzed structured datasets to derive and communicate business insights
-- Practiced data-driven problem solving in a simulated consulting environment
-- Applied analytical thinking to real-world style business scenarios
-
-`Data Analytics` `SQL` `Business Insights`
+`AWS` `Cloud Architecture` `Solution Design`
 
 ---
 
-## 🟣 Achievements
+## Achievements
 
 <div align="center">
 
-| 🏆 Recognition | Details |
-|---|---|
-| DSA Problem Solving | Solved 250+ problems across LeetCode, HackerRank & CodeChef — arrays, trees, graphs, DP |
-| LeetCode Streak | Achieved a 100-day consecutive coding streak |
-| CodeChef Badges | Earned achievement badges through active competitive programming participation |
-| Academic Achievement | Maintaining a CGPA of 8.49/10 through 6 semesters of Computer Engineering |
-| Job Simulations | Completed AWS Solutions Architecture and Deloitte Data Analytics job simulations via Forage |
+| Recognition | Details |
+|:--|:--|
+| **Smart India Hackathon** | Qualified three rounds |
+| **Problem Solving** | 250+ problems solved across LeetCode, HackerRank, and CodeChef |
+| **LeetCode Consistency** | 100-day streak |
+| **Academics** | B.Tech CGPA 8.49/10 · SSC 99.40% |
+| **Project Management** | Agile & Scrum Fundamentals course, ACM Student Chapter, RCPIT (Aug 2026) |
+| **AI Fluency** | Claude Fluency certification |
 
 </div>
 
 ---
 
-## 🟣 Certifications
+## Certifications
 
-**Amazon Web Services**
+<div align="center">
 
-![AWS](https://img.shields.io/badge/AWS-Cloud%20Essentials-6D28D9?style=flat-square&logo=amazonaws&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-Generative%20AI%3A%20Art%20of%20the%20Possible-7C3AED?style=flat-square&logo=amazonaws&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-Foundations%20of%20Prompt%20Engineering-8B5CF6?style=flat-square&logo=amazonaws&logoColor=white)
+**IBM**
 
-**Microsoft (LinkedIn Learning)**
+![IBM](https://img.shields.io/badge/Data_Analytics_with_Python-IBM_Cognitive_Class-4c1d95?style=flat-square&logo=ibm&logoColor=white)
+![IBM](https://img.shields.io/badge/SQL_and_Relational_Databases_101-IBM_Skills_Network-4f46e5?style=flat-square&logo=ibm&logoColor=white)
 
-![Git](https://img.shields.io/badge/Microsoft-Intro%20to%20Git-5B21B6?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/Microsoft-Intro%20to%20GitHub-5B21B6?style=flat-square&logo=github&logoColor=white)
+**Microsoft**
+
+![Microsoft](https://img.shields.io/badge/Power_BI_Learning_Badges-Microsoft_Learn-6d28d9?style=flat-square&logo=microsoft&logoColor=white)
 
 **Infosys Springboard**
 
-![DSA](https://img.shields.io/badge/Infosys-Advanced%20Functional%20DSA-4C1D95?style=flat-square&logo=infosys&logoColor=white)
-![SQL](https://img.shields.io/badge/Infosys-Database%20%26%20SQL-4C1D95?style=flat-square&logo=infosys&logoColor=white)
+![Infosys](https://img.shields.io/badge/Database_SQL-Infosys_Springboard-5b21b6?style=flat-square)
 
-**IBM & HackerRank**
+**HackerRank & CodeChef**
 
-![IBM](https://img.shields.io/badge/IBM-SQL%20%26%20Relational%20DB%20101-6D28D9?style=flat-square&logo=ibm&logoColor=white)
-![HackerRank](https://img.shields.io/badge/HackerRank-Problem%20Solving%20(Basic)-8B5CF6?style=flat-square&logo=hackerrank&logoColor=white)
-![HackerRank](https://img.shields.io/badge/HackerRank-SQL%20(Basic)-A78BFA?style=flat-square&logo=hackerrank&logoColor=white)
+![HackerRank](https://img.shields.io/badge/SQL_Basic-HackerRank-4338ca?style=flat-square&logo=hackerrank&logoColor=white)
+![CodeChef](https://img.shields.io/badge/SQL_Practice_Queries-CodeChef-4c1d95?style=flat-square&logo=codechef&logoColor=white)
 
----
+**AWS**
 
-## 🟣 Coding Profiles
+![AWS](https://img.shields.io/badge/AWS_Cloud_Essentials-AWS-4f46e5?style=flat-square&logo=amazonwebservices&logoColor=white)
 
-<div align="center">
+**Anthropic**
 
-[![LeetCode](https://img.shields.io/badge/LeetCode-2E1065?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/IshitaGujarathi)
-[![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-4C1D95?style=for-the-badge&logo=geeksforgeeks&logoColor=white)](https://www.geeksforgeeks.org/user/IshitaGujarathi)
-[![HackerRank](https://img.shields.io/badge/HackerRank-5B21B6?style=for-the-badge&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/IshitaGujarathi)
-[![CodeChef](https://img.shields.io/badge/CodeChef-6D28D9?style=for-the-badge&logo=codechef&logoColor=white)](https://www.codechef.com/users/IshitaGujarathi)
+![Claude](https://img.shields.io/badge/Claude_Fluency-Anthropic-6d28d9?style=flat-square)
 
 </div>
 
 ---
 
-## 🟣 GitHub Analytics
+## Coding Profiles
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=IshitaGujarathi&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0F0C29&title_color=A78BFA&icon_color=8B5CF6&text_color=C4B5FD&ring_color=6D28D9" width="49%"/>
-<img src="https://streak-stats.demolab.com?user=IshitaGujarathi&theme=tokyonight&hide_border=true&background=0F0C29&ring=6D28D9&fire=A78BFA&currStreakLabel=A78BFA&sideLabels=C4B5FD&currStreakNum=E9D5FF&sideNums=E9D5FF&dates=C4B5FD" width="49%"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=IshitaGujarathi&layout=compact&theme=tokyonight&hide_border=true&bg_color=0F0C29&title_color=A78BFA&text_color=C4B5FD&langs_count=8" width="49%"/>
+[![LeetCode](https://img.shields.io/badge/LeetCode-100_Day_Streak-4c1d95?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com)
+[![HackerRank](https://img.shields.io/badge/HackerRank-SQL_Basic-4f46e5?style=for-the-badge&logo=hackerrank&logoColor=white)](https://www.hackerrank.com)
+[![CodeChef](https://img.shields.io/badge/CodeChef-SQL_Practice-6d28d9?style=for-the-badge&logo=codechef&logoColor=white)](https://www.codechef.com)
 
 </div>
 
 ---
 
-## 🟣 Contribution Activity
+## GitHub Analytics
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=IshitaGujarathi&theme=react-dark&bg_color=0F0C29&color=A78BFA&line=8B5CF6&point=E9D5FF&area=true&hide_border=true" width="100%"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=IshitaGujarathi&show_icons=true&theme=radical&hide_border=true&bg_color=0f0c29&title_color=a78bfa&icon_color=7c3aed&text_color=e0e7ff&count_private=true" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=IshitaGujarathi&layout=compact&theme=radical&hide_border=true&bg_color=0f0c29&title_color=a78bfa&text_color=e0e7ff" />
+
+<br/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=IshitaGujarathi&theme=radical&hide_border=true&background=0f0c29&ring=7c3aed&fire=a78bfa&currStreakLabel=a78bfa&sideLabels=e0e7ff&currStreakNum=e0e7ff&sideNums=e0e7ff&dates=94a3b8" />
 
 </div>
 
 ---
 
+## GitHub Trophies
 
+<div align="center">
 
-## 🟣 Current Focus
+<img src="https://github-profile-trophy.vercel.app/?username=IshitaGujarathi&theme=onedark&no-frame=true&no-bg=true&column=7&margin-w=10&margin-h=10" />
+
+</div>
+
+---
+
+## Contribution Activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=IshitaGujarathi&bg_color=0f0c29&color=a78bfa&line=7c3aed&point=e0e7ff&area=true&area_color=6d28d9&hide_border=true" width="100%" />
+
+</div>
+
+---
+
+## Contribution Snake
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/IshitaGujarathi/IshitaGujarathi/output/github-snake-dark.svg" alt="Contribution Snake" width="100%" />
+
+</div>
+
+---
+
+## Current Focus
 
 ```yaml
-current_focus:
-  learning:
-    - Advanced Spring Security & JWT Patterns
-    - AI/NLP for Real-World Applications
-    - System Design Fundamentals
-    - PostgreSQL & Supabase at Scale
-  building:
-    - Resume Analyzer (AI-Powered, React + Spring Boot + PostgreSQL/Supabase)
-  exploring:
-    - Machine Learning Fundamentals
-    - Generative AI in Software Engineering
-    - Cloud-Native Deployment on AWS
-  open_to:
-    - Software Engineer Roles
-    - Java Full Stack Developer Roles
-    - Backend Developer Roles
-    - AI/ML-Oriented Opportunities
-    - Data Engineering
+Learning:
+  - Advanced SQL (window functions, CTEs, query optimization)
+  - Statistical analysis and A/B testing with Python
+  - Advanced DAX and data modeling in Power BI
+
+Building:
+  - Data analytics portfolio projects with end-to-end dashboards
+  - Supply chain and business performance analysis
+
+Exploring:
+  - Machine learning for predictive analytics
+  - Cloud data warehousing on AWS
+  - Generative AI tools for analytics workflows
+
+Open To:
+  - Data Analyst / Junior Data Analyst roles
+  - BI Analyst roles
+  - Data Analytics internships
 ```
 
 ---
 
-## 🟣 Connect With Me
+## Connect
 
 <div align="center">
 
-[![Gmail](https://img.shields.io/badge/Gmail-ishgujarathi07%40gmail.com-6D28D9?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ishgujarathi07@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-5B21B6?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ishita-gujarathi-370186302/)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-4C1D95?style=for-the-badge&logo=github&logoColor=white)](https://github.com/IshitaGujarathi)
+[![Gmail](https://img.shields.io/badge/Gmail-ishgujarathi07@gmail.com-4c1d95?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ishgujarathi07@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-ishita--gujarathi-4f46e5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ishita-gujarathi-370186302)
+[![GitHub](https://img.shields.io/badge/GitHub-IshitaGujarathi-6d28d9?style=for-the-badge&logo=github&logoColor=white)](https://github.com/IshitaGujarathi)
+[![Portfolio](https://img.shields.io/badge/Portfolio-View_Projects-312e81?style=for-the-badge&logo=githubpages&logoColor=white)](https://github.com/IshitaGujarathi?tab=repositories)
 
 </div>
 
@@ -314,8 +363,8 @@ current_focus:
 
 <div align="center">
 
-*"Secure by design, scalable by architecture — engineering that lasts."*
+*Data is only valuable when it changes a decision.*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6D28D9,50:302B63,100:0F0C29&height=150&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6d28d9,50:302b63,100:0f0c29&height=140&section=footer" width="100%" />
 
 </div>
