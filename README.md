@@ -17,6 +17,10 @@
 
 </div>
 
+<div align="center">
+<img src="assets/ticker.svg" alt="Tools I work with" width="100%" />
+</div>
+
 <a id="about"></a>
 <img src="assets/sec-about.svg" alt="About" width="100%" />
 
@@ -26,6 +30,10 @@ My engineering background (Java, Spring Boot, React.js, MySQL) means I understan
 
 <div align="center">
 <img src="assets/pipeline.svg" alt="Analytics workflow: Raw Data, Clean, Query, Visualize, Decide" width="100%" />
+</div>
+
+<div align="center">
+<img src="assets/kpi.svg" alt="Key metrics" width="100%" />
 </div>
 
 - Exploratory and statistical analysis with **pandas** and **NumPy**
@@ -146,6 +154,10 @@ A responsive storefront for product browsing and user interactions.
 <a id="experience"></a>
 <img src="assets/sec-experience.svg" alt="Experience" width="100%" />
 
+<div align="center">
+<img src="assets/timeline.svg" alt="Experience timeline" width="100%" />
+</div>
+
 ### AI/ML with Data Science Intern · YBI Foundation
 `Dec 2024 – Jan 2025`
 
@@ -196,7 +208,7 @@ Analyzed application hosting requirements and evaluated cloud architecture scena
 <img src="assets/sec-certifications.svg" alt="Certifications" width="100%" />
 
 <div align="center">
-<img src="assets/certs.svg" alt="Certifications" width="100%" />
+<img src="assets/certs.svg" alt="15 certifications, courses, simulations and internships" width="100%" />
 </div>
 
 <a id="coding-profiles"></a>
